@@ -1,0 +1,6 @@
+{
+  "model_type": "bert",
+  "auto_map": {
+    "AutoTokenizer": "tokenization_custom.CustomTokenizer"
+  }
+}
